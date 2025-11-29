@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini ERP – Login y Productos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Mini ERP – Demo Tecnologías Emergentes</h1>
+
+    <!-- Sección de Login -->
+    <section class="card">
+      <h2>Autenticación</h2>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" type="email" required placeholder="usuario@ejemplo.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input id="password" type="password" required placeholder="********" />
+        </div>
+
+        <button type="submit">Ingresar</button>
+      </form>
+
+      <div id="login-message" class="message"></div>
+    </section>
+
+    <!-- Sección de Usuario Logueado -->
+    <section id="user-section" class="card hidden">
+      <h2>Usuario Autenticado</h2>
+      <p><strong>Email:</strong> <span id="user-email"></span></p>
+      <p><strong>Token (recortado):</strong> <span id="user-token"></span></p>
+      <button id="logout-btn" class="btn-secondary">Cerrar sesión</button>
+    </section>
+
+    <!-- Sección de Productos -->
+    <section id="products-section" class="card hidden">
+      <h2>Lista de Productos</h2>
+      <button id="load-products-btn">Cargar productos</button>
+      <div id="products-message" class="message"></div>
+
+      <table id="products-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody id="products-tbody">
+          <tr>
+            <td colspan="3" style="text-align:center; color:#777;">
+              No hay productos cargados.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>

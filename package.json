@@ -1,0 +1,10 @@
+{
+  "name": "mini-erp-front-te",
+  "version": "1.0.0",
+  "description": "Mini app estática para Tecnologías Emergentes – Login + Productos + GitHub Pages",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "author": "Tu Nombre",
+  "license": "MIT"
+}
