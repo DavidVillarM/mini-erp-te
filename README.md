@@ -12,7 +12,7 @@ Pequeña aplicación web estática que:
 ## 2. Requisitos técnicos
 
 - Node.js + npm instalados.
-- Repositorio público en GitHub.
+- Repositorio público en GitHub
 
 ## 3. Scripts de npm
 
